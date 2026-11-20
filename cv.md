@@ -7,7 +7,7 @@
   <ul>
     <li>
       <strong>Johns Hopkins University</strong><br>
-      Physics and Astronomy Ph.D. Student (current)<br>
+      Physics and Astronomy Ph.D. Candidate (current)<br>
       M.A. Physics (2026)<br>
       2024 – Present
     </li>
@@ -85,16 +85,18 @@
 
   <h2>Conference Talks and Posters</h2>
   <ul>
+    <li>Z. Ko, P. McGill. Improving Atmospheric Characterization with Pandora, CHEXO, Fairfax, VA, November 2026. (Oral Presentation)</li>
+    <li>Z. Ko, P. McGill. NASA's Pandora SmallSat Mission for Exoplanet Atmospheric Science, Exojamboree, Baltimore, MD, November 2026. (Oral Presentation)</li>
     <li>Z. Ko, P. McGill. Characterizing Exoplanet Atmospheres with the Pandora SmallSat Mission, Space Science Institute Seminar, Lawrence Livermore National Laboratory, Livermore, CA, September 2026. (Oral Presentation)</li>
 <li>Z. Ko, P. McGill. Empirically Correcting Stellar Contamination with NASA's Pandora Mission, Annual Poster Showcase, Lawrence Livermore National Laboratory, Livermore, CA, July 2026. (Poster)</li>
-    <li>Z. Ko, N. Espinoza, A. Jordan, P. McGill. JWST Transmission Spectrum of a GEMS Target, Exoplanets 6, Porto, Portugal, June 2026. (Poster)</li>
+    <li>Z. Ko, N. Espinoza, A. Jordán, P. McGill. JWST Transmission Spectrum of a GEMS Target, Exoplanets 6, Porto, Portugal, June 2026. (Poster)</li>
     <li>Z. Ko, P. McGill. Mitigating Stellar Contamination with Pandora Data, Pandora Team Meeting, NASA Goddard, Greenbelt, MD, June 2026. (Oral Presentation)</li>
-    <li>Z. Ko, N. Espinoza, A. Jordan. Probing the Atmospheres of Giant Planets around M Stars Amid Stellar Contamination, Invited Speaker, Universidad de Chile, Santiago, Chile, March 2026. (Oral Presentation)</li>
-    <li>Z. Ko, N. Espinoza, A. Jordan. Characterizing Giant Planets around M Dwarfs amid Stellar Contamination with Gaussian Processes, Invited Speaker, Pontifical Catholic University, Santiago, Chile, March 2026. (Oral Presentation)</li>
-    <li>Z. Ko, N. Espinoza, A. Jordan. Unveiling the Atmospheres of Giant Planets around M Stars Amid Stellar Contamination, Invited Speaker, Universidad Diego Portales, Santiago, Chile, March 2026. (Oral Presentation)</li>
-    <li>Z. Ko, N. Espinoza, A. Jordan. Mitigating Stellar Contamination in JWST Transit Data with Gaussian Processes, Exojamboree, Baltimore, MD, November 2025. (Oral Presentation)</li>
-    <li>Z. Ko, N. Espinoza, A. Jordan. A Gaussian Process Framework for Exoplanet Atmospheric Retrievals, Exoclimes VII, Montreal, QC, Canada, July 2025. (Poster)</li>
-    <li>Z. Ko, N. Espinoza, A. Jordan. Gaussian Process Retrievals for TOI-3235b, Emerging Researchers in Exoplanet Science Symposium X, Princeton University, Princeton, NJ, June 2025. (Oral Presentation)</li>
+    <li>Z. Ko, N. Espinoza, A. Jordán. Probing the Atmospheres of Giant Planets around M Stars Amid Stellar Contamination, Invited Speaker, Universidad de Chile, Santiago, Chile, March 2026. (Oral Presentation)</li>
+    <li>Z. Ko, N. Espinoza, A. Jordán. Characterizing Giant Planets around M Dwarfs amid Stellar Contamination with Gaussian Processes, Invited Speaker, Pontifical Catholic University, Santiago, Chile, March 2026. (Oral Presentation)</li>
+    <li>Z. Ko, N. Espinoza, A. Jordán. Unveiling the Atmospheres of Giant Planets around M Stars Amid Stellar Contamination, Invited Speaker, Universidad Diego Portales, Santiago, Chile, March 2026. (Oral Presentation)</li>
+    <li>Z. Ko, N. Espinoza, A. Jordán. Mitigating Stellar Contamination in JWST Transit Data with Gaussian Processes, Exojamboree, Baltimore, MD, November 2025. (Oral Presentation)</li>
+    <li>Z. Ko, N. Espinoza, A. Jordán. A Gaussian Process Framework for Exoplanet Atmospheric Retrievals, Exoclimes VII, Montreal, QC, Canada, July 2025. (Poster)</li>
+    <li>Z. Ko, N. Espinoza, A. Jordán. Gaussian Process Retrievals for TOI-3235b, Emerging Researchers in Exoplanet Science Symposium X, Princeton University, Princeton, NJ, June 2025. (Oral Presentation)</li>
     <li>Z. Ko, S. J. Miller, K. Chatziioannou. Analyzing the Effective and Component Spin Distributions of Binary Black Hole Mergers, American Physical Society April Meeting, Minneapolis, MN, April 2023. (Oral Presentation)</li>
     <li>Z. Ko, H. Isaacson, A. Zuckerman, S. Croft. Search for Laser Emission Lines with the Automated Planet Finder Telescope, American Astronomical Society Meeting, Seattle, WA, January 2023. (Poster)</li>
     <li>Z. Ko, H. Isaacson, A. Zuckerman. Search for Laser Emission Lines with the Automated Planet Finder Telescope, AbSciCon, Atlanta, GA, May 2022. (Poster)</li>
@@ -112,8 +114,8 @@
   <ul>
     <li>
       <strong>STEM Mentor at learnSTEM Research Mentorship Program</strong><br>
-      March 2026 – June 2026<br>
-      Mentor a high school student in a 9-week program to complete an independent research project.
+      March 2026 – Present<br>
+      Mentor high school and middle school students in 9-week programs to complete an independent research project.
     </li>
     <li>
       <strong>Physics and Astronomy Peer Mentor at Johns Hopkins</strong><br>
