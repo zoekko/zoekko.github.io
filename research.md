@@ -6,7 +6,7 @@ title: Research
 # Research
 
 <div style="text-align: left; margin-bottom: 3em;">
-<b>My current research focuses on implementing statistical methods to effectively mitigate stellar contamination in transmission spectroscopy, opening the door to more accurate characterizations of exoplanetary atmospheres.</b>
+My current research focuses on implementing statistical methods to effectively mitigate stellar contamination in transmission spectroscopy, opening the door to more accurate characterizations of exoplanetary atmospheres.
 </div>
 
 <div class="project">
