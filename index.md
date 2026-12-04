@@ -10,7 +10,7 @@ title: Home
     <p style="font-size: 1.2em;">zko2 [at] jh.edu</p>
   </div>
   <div style="flex-shrink: 0;">
-    <img src="zoe.jpg" alt="Zoe Ko" width="200" style="border-radius: 50%;">
+    <img src="images/zoe.jpg" alt="Zoe Ko" width="200" style="border-radius: 50%;">
   </div>
 </div>
 

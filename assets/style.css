@@ -131,3 +131,32 @@ b {
   color: #222;
   margin-right: 2px;
 }
+
+/* Research page: one entry per project, image beside text */
+.project {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5em;
+  margin: 2em 0;
+  text-align: left;
+}
+
+.project-img {
+  flex-shrink: 0;
+  width: 300px;
+  height: auto;
+}
+
+.project-text h3 {
+  margin-top: 0;
+}
+
+@media (max-width: 700px) {
+  .project {
+    flex-direction: column;
+  }
+  .project-img {
+    width: 100%;
+    max-width: 400px;
+  }
+}

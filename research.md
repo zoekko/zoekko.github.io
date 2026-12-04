@@ -7,28 +7,24 @@ title: Research
 
 <div style="text-align: left;">
 <b>My current research focuses on implementing statistical methods to effectively mitigate stellar contamination in transmission spectroscopy, opening the door to more accurate characterizations of exoplanetary atmospheres.</b>
-<br><br>
-Since the launch of NASA’s James Webb Space Telescope (JWST), the field of exoplanet atmosphere characterization has made exceptional advances. Transmission spectroscopy now allows astronomers to detect molecules and clouds on all sorts of exoplanets, offering insights into planet formation and migration history and will ultimately allow scientists to answer: are there any habitable worlds out there?
 </div>
 
-<div class="image-container">
-  <img src="trans_spec.png" alt="Transmission Spectrum">
-  <div class="caption">Source: NASA</div>
+<div class="project">
+  <img class="project-img" src="images/pandora.jpg" alt="NASA Pandora SmallSat">
+  <div class="project-text">
+    <h3>NASA’s Pandora SmallSat Mission: Gaussian Processes for Simulated Stellar Heterogeneity Corrections under Imperfect Stellar Models</h3>
+    <p>We develop a Gaussian-process framework for NASA’s Pandora mission to improve corrections for stellar contamination in exoplanet spectra. Rather than treating stellar atmosphere models as exact, our method lets Pandora’s repeated observations learn wavelength-dependent corrections to the modeled spectra of the stellar surface and its spots, then carries that uncertainty into estimates of planetary atmospheres. Tests on simulated K- and M-dwarf systems show improved recovery of stellar spectra, especially when stellar models are inaccurate, and can reduce resulting biases in atmospheric composition.</p>
+    <p>Check out our paper <a href="https://arxiv.org/html/2611.34720v1" target="_blank">here</a>.</p>
+  </div>
 </div>
 
-<div style="text-align: left;">
-However, this process is complicated by stellar contamination—variability and heterogeneities like spots on the host star—which can mimic or obscure the signals from planetary atmospheres. Physical models used to correct for this are frequently oversimplified, while more accurate, physics-based models are currently too computationally demanding to use broadly.
-</div>
-
-<div class="image-container">
-  <img src="stellar_contamination.jpg" alt="Stellar Contamination">
-  <div class="caption">Source: Rackham, Benjamin V., Dániel Apai, and Mark S. Giampapa. "The transit light source effect: false spectral features and incorrect densities for M-dwarf transiting planets." The Astrophysical Journal 853.2 (2018): 122</div>
-</div>
-
-<div style="text-align: left;">
-My current work aims to overcome these challenges by implementing Gaussian Processes into the atmospheric retrieval pipeline. Rather than relying solely on physical models, <b>I develop a flexible, data-driven framework that can effectively model the unknown and complex stellar signals present in transmission spectra.</b> Gaussian Processes are flexible statistical models that can capture complex patterns in data without assuming a specific form, making them a powerful tool to characterize stellar noise in transmission spectra.
-<br><br>
-<b>Ultimately, the goal of my current work is to push the boundaries of exoplanet atmospheric characterization by implementing novel statistical frameworks that can robustly disentangle planetary signals from stellar contamination.</b>
+<div class="project">
+  <img class="project-img" src="images/GEM.jpg" alt="TOI-3235 b">
+  <div class="project-text">
+    <h3>JWST Transmission Spectroscopy of TOI-3235 b: Challenges in Constraining Giant Planet Atmospheres Around M Dwarfs Amid Stellar Contamination</h3>
+    <p>We use JWST observations to characterize TOI-3235 b, a cool gas giant orbiting a low-mass M dwarf—a system that challenges standard planet-formation theories. Our retrievals show that stellar activity can mimic or obscure atmospheric features, making the inferred composition highly dependent on how stellar contamination is modeled. When we account for residual wavelength-correlated structure, the planet’s composition remains unconstrained by the transit spectrum alone. We find that a future eclipse observation could separate planetary emission from stellar effects and help test how this unusual giant planet formed.</p>
+    <p>Check out our paper <a href="https://iopscience.iop.org/article/10.3847/1538-3881/ae9545" target="_blank">here</a>.</p>
+  </div>
 </div>
 
 # Past Research
