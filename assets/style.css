@@ -132,18 +132,19 @@ b {
   margin-right: 2px;
 }
 
-/* Research page: one entry per project, image beside text */
+/* Research page: one entry per project, image centered above text */
 .project {
   display: flex;
-  align-items: flex-start;
-  gap: 1.5em;
-  margin: 2em 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+  margin: 2.5em 0;
   text-align: left;
 }
 
 .project-figure {
-  flex-shrink: 0;
   width: 350px;
+  max-width: 100%;
   margin: 0;
 }
 
@@ -160,16 +161,10 @@ b {
   margin-top: 0.3em;
 }
 
-.project-text h3 {
-  margin-top: 0;
+.project-text {
+  align-self: stretch;
 }
 
-@media (max-width: 700px) {
-  .project {
-    flex-direction: column;
-  }
-  .project-figure {
-    width: 100%;
-    max-width: 350px;
-  }
+.project-text h3 {
+  margin-top: 0;
 }
