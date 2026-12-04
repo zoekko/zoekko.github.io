@@ -28,7 +28,7 @@ title: Research
   </figure>
   <div class="project-text">
     <h3>JWST Transmission Spectroscopy of TOI-3235 b: Challenges in Constraining Giant Planet Atmospheres Around M Dwarfs Amid Stellar Contamination</h3>
-    <p>We use JWST observations to study the atmosphere of TOI-3235 b, a cool gas giant orbiting a low-mass M dwarf—a system that challenges standard planet-formation theories. Our analysis show that stellar activity can mimic or obscure atmospheric features, making the inferred planetary atmospheric composition highly dependent on how stellar contamination is modeled. We find that a future eclipse observation could separate planetary emission from stellar effects and help test how this unusual giant planet formed.</p>
+    <p>We use JWST observations to study the atmosphere of TOI-3235 b, a cool gas giant orbiting a low-mass M dwarf—a system that challenges standard planet-formation theories. Our analysis shows that stellar activity can mimic or obscure atmospheric features, making the inferred planetary atmospheric composition highly dependent on how stellar contamination is modeled. We find that a future eclipse observation could separate planetary emission from stellar effects and help test how this unusual giant planet formed.</p>
     <p>Check out our paper <a href="https://iopscience.iop.org/article/10.3847/1538-3881/ae9545" target="_blank">here</a>.</p>
   </div>
 </div>
