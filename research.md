@@ -16,7 +16,7 @@ title: Research
   </figure>
   <div class="project-text">
     <h3>NASA’s Pandora SmallSat Mission: Gaussian Processes for Simulated Stellar Heterogeneity Corrections under Imperfect Stellar Models</h3>
-    <p>We develop a Gaussian-process framework for NASA’s Pandora mission to improve corrections for stellar contamination in exoplanet spectra. Rather than treating stellar atmosphere models as exact, our method lets Pandora’s repeated observations learn wavelength-dependent corrections to the modeled spectra of the stellar surface and its spots, then carries that uncertainty into estimates of planetary atmospheres. Tests on simulated K- and M-dwarf systems show improved recovery of stellar spectra, especially when stellar models are inaccurate, and can reduce resulting biases in atmospheric composition.</p>
+    <p>NASA’s Pandora SmallSat mission launched in January of 2026 to address stellar contamination, which can obscure the atmospheres of planets orbiting active stars. We develop a Gaussian-process framework to model stellar contamination effects in simulated Pandora data. Rather than assuming current stellar models are exact, our approach leverages Pandora’s repeated observations to learn corrections to the spectra of the star and its spots and propagates this into the planet’s atmosphere. This offers a flexible, data-driven method to tackle stellar contamination.</p>
     <p>Check out our paper <a href="https://arxiv.org/html/2611.34720v1" target="_blank">here</a>.</p>
   </div>
 </div>
