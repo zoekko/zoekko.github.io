@@ -77,7 +77,7 @@
 
   <h2>Publications</h2>
   <ul>
-    <li>Z. Ko, P. McGill, B. V. Rackham, D. Apai, A. R. Iyer, J. F. Rowe, L. Welbanks, S. Saha, Y. Rotman, & The Pandora Team. 2026, "NASA's Pandora SmallSat Mission: Gaussian Processes for Simulated Stellar Contamination Corrections amid Imperfect Stellar Models," AJ, under review.</li>
+    <li>Z. Ko, P. McGill, B. V. Rackham, D. Apai, A. R. Iyer, J. F. Rowe, L. Welbanks, S. Saha, Y. Rotman, & The Pandora Team. 2026, "NASA's Pandora SmallSat Mission: Gaussian Processes for Simulated Stellar Contamination Corrections amid Imperfect Stellar Models," AJ, 173, 20</li>
     <li>Z. Ko, N. Espinoza, A. Jordán, D. Bayliss, E. M. Bryant, M. Schlecker, M. J. Hobson, R. Brahm, R. Burn, & T. Henning. 2026, "JWST Transmission Spectroscopy of TOI-3235 b: Challenges in Constraining Giant Planet Atmospheres around M Dwarfs amid Stellar Contamination," AJ, 172, 174</li>
     <li>S. J. Miller, Z. Ko, T. Callister, & K. Chatziioannou. 2024, "Gravitational waves carry information beyond effective spin parameters but it is hard to extract," Phys. Rev. D, 109, 104036</li>
     <li>A. Zuckerman, Z. Ko, H. Isaacson, S. Croft, D. Price, M. Lebofsky, & A. Siemion. 2023, "The Breakthrough Listen Search for Intelligent Life: A Laser Search Pipeline for the Automated Planet Finder," AJ, 165, 114</li>
