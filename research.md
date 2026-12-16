@@ -17,7 +17,7 @@ My current research focuses on implementing statistical methods to effectively m
   <div class="project-text">
     <h3>NASA’s Pandora SmallSat Mission: Gaussian Processes for Simulated Stellar Heterogeneity Corrections under Imperfect Stellar Models</h3>
     <p>NASA’s Pandora SmallSat mission launched in January of 2026 to address stellar contamination, which can obscure the atmospheres of planets orbiting active stars. We develop a Gaussian-process framework to model stellar contamination effects in simulated Pandora data. Rather than assuming current stellar models are exact, our approach leverages Pandora’s repeated observations to learn corrections to the spectra of the star and its spots and propagates this into the planet’s atmosphere. This offers a flexible, data-driven method to tackle stellar contamination.</p>
-    <p>Check out our paper <a href="https://arxiv.org/html/2611.34720v1" target="_blank">here</a>.</p>
+    <p>Check out our paper <a href="https://doi.org/10.3847/1538-3881/aec7c7" target="_blank">here</a>.</p>
   </div>
 </div>
 <div class="project">
