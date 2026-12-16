@@ -20,7 +20,6 @@ My current research focuses on implementing statistical methods to effectively m
     <p>Check out our paper <a href="https://arxiv.org/html/2611.34720v1" target="_blank">here</a>.</p>
   </div>
 </div>
-
 <div class="project">
   <figure class="project-figure">
     <img src="images/GEM.jpg" alt="TOI-3235 b">
